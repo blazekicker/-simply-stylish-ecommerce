@@ -111,7 +111,7 @@ export default function ProductsPage() {
             <div className="text-gray-400 text-6xl mb-4">📦</div>
             <h2 className="text-2xl font-bold text-gray-900 mb-2">No Products Available</h2>
             <p className="text-gray-600 mb-4">
-              We're currently updating our product catalog. Please check back soon!
+              We&apos;re currently updating our product catalog. Please check back soon!
             </p>
             <p className="text-sm text-gray-500">
               Note: Make sure you have active products in your Stripe dashboard.
